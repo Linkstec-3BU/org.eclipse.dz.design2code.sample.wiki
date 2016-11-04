@@ -1,17 +1,18 @@
-==机能定义==
+==機能定義==
 ===右クリック===
-*[空Brock追加]
-*[Brock削除]
-*[制御Brock追加]
-**[条件分岐Brock追加(if..else if)文)]
-**[繰り返しBrock追加(for-each文)]
-**[例外処理Brock追加(try..catch..finally文)]
-*[演算Brock追加]
-**[変数宣言Brock追加]
-**[計算式Brock追加]
-**[呼出Brock追加]
-*[Return Brock追加]
-*[Break Brock追加]
+*空Brock追加 
+*Brock削除 
+*制御Brock追加 
+**条件分岐Brock追加(if..else if)文) 
+**繰り返しBrock追加(for-each文) 
+**例外処理Brock追加(try..catch..finally文) 
+*演算Brock追加 
+**変数宣言Brock追加 
+**計算式Brock追加 
+**呼出Brock追加
+*Return Brock追加
+*Break Brock追加
+*Continue Brock追加
 ===ダブルクリック===
 *空Brock以外の編集画面を開く
 *任意の列にダブルクリックすると、該当Brockの編集画面を開く
